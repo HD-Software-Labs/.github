@@ -49,6 +49,12 @@ Key principle: **invoicing ≠ payment.** Debt is created by invoices, money mov
 through transactions — partial settlements, receivables/payables aging and cash-balance
 reconciliation fall out of this separation naturally.
 
+### Product screenshots *(sample data, amounts redacted)*
+
+| Dashboard | Cash Accounts |
+|---|---|
+| ![Dashboard](assets/bw_dashboard.png) | ![Cash Accounts](assets/bw_kasa.png) |
+
 **Engineering practices:** domain-first schema design, optimistic concurrency,
 soft delete with global query filters, auditing interceptors, UTC-everywhere date
 discipline, AI-assisted development workflow (Claude Code).
